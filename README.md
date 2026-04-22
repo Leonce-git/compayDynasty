@@ -1,2 +1,2 @@
-# compayDynasty
+# CompanyDynasty
 le site dynasty
